@@ -1,5 +1,4 @@
 id,modulo,item,aspecto,proposta_da_ia,decisao,versao_final,motivo,fonte,tipo_de_erro,data
-  EXEMPLO-1,04-classificacao-lgpd,estado_civil,dado sensível,"Sim, sensível",corrigido,"Pessoal, não sensível","Estado civil não está no rol de dados sensíveis da LGPD","LGPD, art. 5º, II",classificação em excesso,AAAA-MM-DD
-  EXEMPLO-2,04-classificacao-lgpd,renda_mensal,base legal,Consentimento,corrigido,Proteção do crédito,"Para análise de crédito a LGPD prevê base própria; consentimento seria frágil, porque pode ser revogado","LGPD, art. 7º, X",base legal inadequada,AAAA-MM-DD
-  EXEMPLO-3,02-glossario-de-negocio,inadimplência,definição,Falta de pagamento de uma obrigação no vencimento,corrigido,[definição com o critério de dias de atraso da documentação da base],"Definição genérica; o negócio precisa do critério de corte",Documentação da base,definição genérica,AAAA-MM-DD
-  
+EXEMPLO-1,04-classificacao-lgpd,estado_civil,dado sensível,"Sim, sensível",corrigido,"Pessoal, não sensível","Estado civil não está no rol de dados sensíveis da LGPD","LGPD, art. 5º, II",classificação em excesso,AAAA-MM-DD
+EXEMPLO-2,04-classificacao-lgpd,renda_mensal,base legal,Consentimento,corrigido,Proteção do crédito,"Para análise de crédito a LGPD prevê base própria; consentimento seria frágil, porque pode ser revogado","LGPD, art. 7º, X",base legal inadequada,AAAA-MM-DD
+EXEMPLO-3,02-glossario-de-negocio,inadimplência,definição,Falta de pagamento de uma obrigação no vencimento,corrigido,[definição com o critério de dias de atraso da documentação da base],"Definição genérica; o negócio precisa do critério de corte",Documentação da base,definição genérica,AAAA-MM-DD
