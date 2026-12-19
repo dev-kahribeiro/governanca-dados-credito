@@ -1,0 +1,9 @@
+# Dados brutos não entram no repositório
+dados/
+*.csv
+!03-dicionario-de-dados/dicionario.csv
+!02-glossario-de-negocio/glossario.csv
+!revisao-da-ia/registro-de-revisao.csv
+*.xlsx
+*.zip
+.DS_Store
